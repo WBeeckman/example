@@ -3,6 +3,8 @@
 A small [Shiny for Python](https://shiny.posit.co/py/) app that runs entirely in the
 browser with [Shinylive](https://shiny.posit.co/py/docs/shinylive.html) — no server needed.
 
+**Live app:** https://wbeeckman.github.io/example/
+
 ## Run locally
 
 ```bash
